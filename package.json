@@ -1,0 +1,15 @@
+{
+  "name": "everly-wedding-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wedding planning portal with server-side account storage",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1"
+  }
+}
